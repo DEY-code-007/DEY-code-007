@@ -38,7 +38,7 @@
 ### 📚 Right now
 
 - Building İmecia's first pilot projects with real businesses
-- Learning Python, Java and discrete mathematics at university
+- Studying Software Engineering at Bahçeşehir University
 - Balancing code, classes and football practice
 
 <p align="center">
