@@ -18,8 +18,6 @@
 
 **[RONIN](https://github.com/DEY-code-007/ronin-showcase)** is my personal AI chief of staff. It runs on my laptop, keeps its memory in a structured notes vault, talks to me by voice and on Telegram, and handles my email, calendar and outreach (it always asks before sending anything).
 
-**[Kent Halı](https://github.com/DEY-code-007/kent-hali-showcase)** is an online shop for a hand-woven carpet and kilim shop in Beşiktaş, with WhatsApp checkout and an owner admin panel.
-
 ### 🛠️ What I work with
 
 <p>
