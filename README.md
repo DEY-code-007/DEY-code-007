@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://imecia.com/en"><img src="https://img.shields.io/badge/imecia.com-0c0a09?style=for-the-badge&logo=googlechrome&logoColor=e0c58d" alt="imecia.com"></a>
+  <a href="https://14hafta.com"><img src="https://img.shields.io/badge/14hafta.com-15233b?style=for-the-badge&logo=bookstack&logoColor=7cc4ff" alt="14hafta.com"></a>
   <a href="https://instagram.com/imecia.ai"><img src="https://img.shields.io/badge/@imecia.ai-0c0a09?style=for-the-badge&logo=instagram&logoColor=e0c58d" alt="Instagram"></a>
 </p>
 
@@ -17,6 +18,8 @@
 **[İmecia](https://github.com/DEY-code-007/imecia-showcase)** is an AI agency for local businesses. A team of 7 AI agents drafts websites, social media content and Google Business Profiles, and a human checks every delivery before it goes out. Live at [imecia.com](https://imecia.com/en), in Turkish and English.
 
 **[RONIN](https://github.com/DEY-code-007/ronin-showcase)** is my personal AI chief of staff. It runs on my laptop, keeps its memory in a structured notes vault, talks to me by voice and on Telegram, and handles my email, calendar and outreach (it always asks before sending anything).
+
+**[14 Hafta](https://14hafta.com)** is a free study site for Bahçeşehir University Software Engineering courses. Every week of the semester gets a topic page and exam-style questions with checked answers, with every code example run and every calculation verified. It covers years 1–2 (16 courses, 249 topics, 2,962 questions) in Turkish and English. Years 3 and 4 are coming soon.
 
 ### 🛠️ What I work with
 
